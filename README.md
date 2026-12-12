@@ -57,52 +57,52 @@ The global Document Management System (DMS) market is estimated at **$10.37B–$
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+- **[Stirling-PDF (`Stirling-Tools/Stirling-PDF`)](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub_Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Self-hosted open-source PDF manipulation suite for redacting sensitive PII, password-protecting, watermarking, signing, and running OCR locally without external cloud uploads.
 
-- **[Syncthing (`syncthing/syncthing`)](https://github.com/syncthing/syncthing)** [![GitHub stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers)  
+- **[Syncthing (`syncthing/syncthing`)](https://github.com/syncthing/syncthing)** [![GitHub_Stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers)  
   Continuous, decentralized peer-to-peer file synchronization engine using mutual TLS authentication to sync sensitive folders across offices without third-party cloud servers.
 
-- **[Rclone (`rclone/rclone`)](https://github.com/rclone/rclone)** [![GitHub stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
+- **[Rclone (`rclone/rclone`)](https://github.com/rclone/rclone)** [![GitHub_Stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
   Indispensable open-source storage CLI featuring `rclone crypt` for transparent client-side encryption and automated backup/sync across 70+ storage backends.
 
-- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, S3-compatible open-source object storage engine supporting WORM immutability (Object Lock), server-side encryption, and enterprise key management.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Leading self-hosted open-source Document Management System (DMS) featuring automated Tesseract OCR, machine-learning document tagging, correspondents, and full-text search.
 
-- **[Restic (`restic/restic`)](https://github.com/restic/restic)** [![GitHub stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
+- **[Restic (`restic/restic`)](https://github.com/restic/restic)** [![GitHub_Stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
   Fast, secure, deduplicated backup program with built-in end-to-end AES-256 encryption for protecting self-hosted document repositories.
 
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   Flagship self-hosted content collaboration and secure file sync platform featuring end-to-end encryption, File Access Control rules, watermarking, ransomware protection, and audit logs.
 
-- **[Seafile (`haiwen/seafile`)](https://github.com/haiwen/seafile)** [![GitHub stars](https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white)](https://github.com/haiwen/seafile/stargazers)  
+- **[Seafile (`haiwen/seafile`)](https://github.com/haiwen/seafile)** [![GitHub_Stars](https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white)](https://github.com/haiwen/seafile/stargazers)  
   High-performance open-source enterprise file sync and share platform supporting client-side encrypted libraries (zero-knowledge), granular folder permissions, and file locking.
 
-- **[Kopia (`kopia/kopia`)](https://github.com/kopia/kopia)** [![GitHub stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
+- **[Kopia (`kopia/kopia`)](https://github.com/kopia/kopia)** [![GitHub_Stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
   Cross-platform, fast, deduplicated, end-to-end encrypted snapshot backup tool for self-hosted document vaults.
 
-- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** [![GitHub stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
+- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** [![GitHub_Stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
   Zero-knowledge encrypted collaboration suite and document vault where all content is encrypted in the browser before reaching the server.
 
-- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** [![GitHub stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
+- **[Teedy (`sismics/docs`)](https://github.com/sismics/docs)** [![GitHub_Stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
   Lightweight, open-source document management system with built-in OCR, workflow management, full-text search, and granular sharing permissions.
 
-- **[Pydio Cells (`pydio/cells`)](https://github.com/pydio/cells)** [![GitHub stars](https://img.shields.io/github/stars/pydio/cells?style=social&color=white)](https://github.com/pydio/cells/stargazers)  
+- **[Pydio Cells (`pydio/cells`)](https://github.com/pydio/cells)** [![GitHub_Stars](https://img.shields.io/github/stars/pydio/cells?style=social&color=white)](https://github.com/pydio/cells/stargazers)  
   Modern, microservice-based open-source document sharing and collaboration platform written in Go with fine-grained security policies, S3 storage backends, and audit trails.
 
-- **[ownCloud Infinite Scale / oCIS (`owncloud/ocis`)](https://github.com/owncloud/ocis)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
+- **[ownCloud Infinite Scale / oCIS (`owncloud/ocis`)](https://github.com/owncloud/ocis)** [![GitHub_Stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
   Modern, cloud-native open-source Enterprise File Sync and Share (EFSS) platform written in Go with decomposed microservice storage, SSO, and granular link permissions.
 
-- **[OpenKM Community Edition (`openkm/document-management-system`)](https://github.com/openkm/document-management-system)** [![GitHub stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers)  
+- **[OpenKM Community Edition (`openkm/document-management-system`)](https://github.com/openkm/document-management-system)** [![GitHub_Stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers)  
   Established open-source Document and Records Management System featuring fine-grained security permissions, audit trails, workflow automation, and full-text indexing.
 
-- **[Papermerge (`papermerge/papermerge-core`)](https://github.com/papermerge/papermerge-core)** [![GitHub stars](https://img.shields.io/github/stars/papermerge/papermerge-core?style=social&color=white)](https://github.com/papermerge/papermerge-core/stargazers)  
+- **[Papermerge (`papermerge/papermerge-core`)](https://github.com/papermerge/papermerge-core)** [![GitHub_Stars](https://img.shields.io/github/stars/papermerge/papermerge-core?style=social&color=white)](https://github.com/papermerge/papermerge-core/stargazers)  
   Open-source document management system designed for archiving and organizing scanned digital documents with OCR and hierarchical folders.
 
-- **[Alfresco Content Services Community (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
+- **[Alfresco Content Services Community (`Alfresco/alfresco-community-repo`)](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub_Stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
   Enterprise-grade open-source Enterprise Content Management (ECM) system offering metadata-driven repositories, CMIS/REST APIs, version control, and records governance.
 
 ### 🧩 Additional Non-GitHub Open-Source Options
